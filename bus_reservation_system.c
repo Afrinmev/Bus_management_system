@@ -158,7 +158,7 @@ int cancelticket()
 int check_bus_status()
 {
     int found=0;
-    printf("\nplease enter bud number:");
+    printf("\nplease enter bus number:");
     scanf("%d",&busnum);
     for(int i=0;i<totalbuses;i++)
     {
@@ -171,9 +171,9 @@ int check_bus_status()
             printf("totalseats:          %d\n",totalseats[i]);
             printf("availableseats:      %d\n",availableseats[i]);
             printf("fare                 %2d\n",fare[i]);
-            
+            break;
         }
-        break;
+        
     }
     if(found==0)
     {
