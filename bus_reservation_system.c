@@ -28,7 +28,7 @@ int main()
     switch(mainchoice)
     {
         case 1:
-        if(1==login())
+        if(login()==1)
         {
             do
             {
